@@ -197,6 +197,8 @@ Task Results:
                 name="Result",
             )
 
+            # Results are output as A2A artifacts for AgentBeats platform
+
         finally:
             self._tool_provider.reset()
 
